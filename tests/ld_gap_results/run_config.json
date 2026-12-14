@@ -1,0 +1,19 @@
+{
+  "root": "/data/archive",
+  "sites": [
+    "ena",
+    "sgp",
+    "bnf",
+    "dst",
+    "hou"
+  ],
+  "start": null,
+  "end": null,
+  "workers": 8,
+  "output": "ld_gap_results",
+  "refresh": false,
+  "no_dqr": true,
+  "min_rate": 0.1,
+  "tolerance": 0.25,
+  "control_sample": 20000
+}
